@@ -1,0 +1,2 @@
+# Review status
+The archived numerical tables were privately recalculated. PCA and OLS outputs differ from the reported summaries; original preprocessing is not available. The experimental means agree, but repeated shear sequences and unclear experimental units undermine independent-observation inference. The public demo uses independently generated fictional observations and is not a validation of the historical data. Raw data, exact process settings and detailed numerical audit are withheld pending publication clearance.
